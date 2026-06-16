@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Local state / model weights — never commit (GBs, license-encumbered)
+.bayou/
+*.safetensors
+*.gguf
+*.mlpackage
+*.mlmodelc
+.cache/
+
+# OS
+.DS_Store
