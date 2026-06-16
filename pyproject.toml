@@ -22,6 +22,7 @@ dependencies = [
     "httpx>=0.27",
     "ddgs>=9",
     "mcp>=1.0",
+    "psutil>=5.9",
 ]
 
 [project.urls]
